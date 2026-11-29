@@ -18,3 +18,4 @@
 - articles/update-own-website.jpg: photo by Innovalabs on Pixabay (https://pixabay.com/photos/software-development-developer-6523979/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/static-vs-cms-website.jpg: photo by Lalmch on Pixabay (https://pixabay.com/photos/computer-macbook-tablet-editing-767781/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-accessibility.jpg: photo by Pexels on Pixabay (https://pixabay.com/photos/computer-laptop-connection-desk-1846056/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/facebook-links-website.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/laptop-notebook-startup-computer-849801/), Pixabay Content License (free, commercial use, no attribution required).
