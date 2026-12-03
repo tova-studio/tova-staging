@@ -22,3 +22,4 @@
 - articles/google-business-profile.jpg: photo by Pexels on Pixabay (https://pixabay.com/photos/phone-android-apps-world-map-1869510/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-contact-page.jpg: photo by Pexels on Pixabay (https://pixabay.com/photos/apple-iphone-notebook-pen-1841553/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-copy-tips.jpg: photo by USA-Reiseblogger on Pixabay (https://pixabay.com/photos/new-year-resolution-write-notepad-5859760/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/questions-ask-web-designer.jpg: photo by analogicus on Pixabay (https://pixabay.com/photos/office-write-to-do-ballpoint-pen-3199438/), Pixabay Content License (free, commercial use, no attribution required).
