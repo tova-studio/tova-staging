@@ -25,3 +25,4 @@
 - articles/questions-ask-web-designer.jpg: photo by analogicus on Pixabay (https://pixabay.com/photos/office-write-to-do-ballpoint-pen-3199438/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-ownership-nz.jpg: photo by hudsoncrafted on Pixabay (https://pixabay.com/photos/coffee-glasses-open-book-study-2511065/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/nz-vs-com-domain.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/laptop-notebook-startup-computer-849801/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/business-email-domain.jpg: photo by Pexels on Pixabay (https://pixabay.com/photos/blank-frame-desk-simple-mockup-1868502/), Pixabay Content License (free, commercial use, no attribution required).
