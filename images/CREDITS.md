@@ -28,3 +28,4 @@
 - articles/business-email-domain.jpg: photo by Pexels on Pixabay (https://pixabay.com/photos/blank-frame-desk-simple-mockup-1868502/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-traffic-good.jpg: photo by Goumbik on Pixabay (https://pixabay.com/photos/chart-graph-finance-financial-data-2785917/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-more-enquiries.jpg: photo by Firmbee on Pixabay (https://pixabay.com/photos/office-freelancer-computer-business-583841/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/website-redesign-seo.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/startup-start-up-notebooks-creative-593334/), Pixabay Content License (free, commercial use, no attribution required).
