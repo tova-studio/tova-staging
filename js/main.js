@@ -221,20 +221,35 @@
     }
   }
 
-  /* 7. Case study pictures: fade between the views of each site ------- */
-  if (!reduceMotion) {
-    document.querySelectorAll('[data-slides]').forEach(function (set, n) {
-      var imgs = set.querySelectorAll('img');
-      if (imgs.length < 2) return;
-      var i = 0;
-      setTimeout(function () {
-        setInterval(function () {
-          if (document.hidden) return;
-          imgs[i].classList.remove('is-on');
-          i = (i + 1) % imgs.length;
-          imgs[i].classList.add('is-on');
-        }, 5000);
-      }, n * 1500);
+  /* 7. Case study pictures: the views of each site, left and right with the arrows, dots, a swipe or
+        the arrow keys; they also move on by themselves every 5 seconds until someone uses them -------- */
+  var arrow = function (d) { return '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="' + (d < 0 ? 'M10.5 2.5 5 8l5.5 5.5' : 'M5.5 2.5 11 8l-5.5 5.5') + '" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'; };
+  document.querySelectorAll('[data-slides]').forEach(function (set, n) {
+    var imgs = set.querySelectorAll('img');
+    if (imgs.length < 2) return;
+    var box = set.parentElement, i = 0, timer = null, used = false;
+    var name = (box.closest('.card, section') && (box.closest('.card, section').querySelector('h2, h3') || {}).textContent || '').trim();
+    var dots = document.createElement('div'); dots.className = 'slides-dots'; dots.setAttribute('aria-hidden', 'true');
+    imgs.forEach(function (_, k) { var s = document.createElement('span'); if (!k) s.className = 'is-on'; dots.appendChild(s); });
+    var show = function (k) {
+      imgs[i].classList.remove('is-on'); dots.children[i].classList.remove('is-on');
+      i = (k + imgs.length) % imgs.length;
+      imgs[i].classList.add('is-on'); dots.children[i].classList.add('is-on');
+    };
+    var go = function (d) { used = true; if (timer) { clearInterval(timer); timer = null; } show(i + d); };
+    [-1, 1].forEach(function (d) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'slides-nav slides-nav--' + (d < 0 ? 'prev' : 'next');
+      b.setAttribute('aria-label', (d < 0 ? 'Previous' : 'Next') + ' picture' + (name ? ' of ' + name : ''));
+      b.innerHTML = arrow(d);
+      b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); go(d); });
+      box.appendChild(b);
     });
-  }
+    box.appendChild(dots);
+    box.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') go(-1); else if (e.key === 'ArrowRight') go(1); });
+    var x0 = null;
+    box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); });
+    if (!reduceMotion) setTimeout(function () { if (!used) timer = setInterval(function () { if (!document.hidden) show(i + 1); }, 5000); }, n * 1500);
+  });
 })();

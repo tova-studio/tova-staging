@@ -305,8 +305,13 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 
 /* ---------- Project cards ---------- */
 
-.card { display: flex; flex-direction: column; gap: 18px; text-decoration: none; }
-.card__media { position: relative; height: 460px; overflow: hidden; background: var(--mist); }
+.card { position: relative; display: flex; flex-direction: column; gap: 18px; text-decoration: none; }
+.card__link { color: inherit; text-decoration: none; }
+.card__link::after { content: ""; position: absolute; inset: 0; z-index: 1; } /* the whole card opens the case study */
+.card__link:focus-visible { outline: none; }
+.card:has(.card__link:focus-visible) { outline: 2px solid var(--driftwood); outline-offset: 6px; }
+.card .stack { flex: 1; }
+.card__media { position: relative; aspect-ratio: 8 / 5; overflow: hidden; background: var(--mist); } /* the shape of the work pictures (2400 × 1500), so every card shows the whole browser window */
 .card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s ease; }
 .card:hover .card__media img { transform: scale(1.03); }
 
@@ -315,6 +320,17 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 .slides > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.2s ease, transform .8s ease; }
 .slides > img.photo { object-position: top; }
 .slides > img.is-on { opacity: 1; }
+/* left and right through the pictures (buttons and dots added by js/main.js), above the card's link */
+.slides-nav { position: absolute; top: 50%; z-index: 2; width: 44px; height: 44px; margin-top: -22px; display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--line); border-radius: 50%; background: rgba(251, 248, 242, .92); color: var(--ink); cursor: pointer; opacity: .9; transition: opacity .2s ease, background .2s ease; }
+.slides-nav:hover, .slides-nav:focus-visible { opacity: 1; background: var(--cream); }
+.slides-nav:focus-visible { outline: 2px solid var(--driftwood); outline-offset: 2px; }
+.slides-nav--prev { left: 14px; } .slides-nav--next { right: 14px; }
+.slides-nav svg { width: 16px; height: 16px; }
+.slides-dots { position: absolute; left: 0; right: 0; bottom: 14px; z-index: 2; display: flex; justify-content: center; gap: 8px; pointer-events: none; }
+.slides-dots span { width: 7px; height: 7px; border-radius: 50%; background: rgba(251, 248, 242, .7); box-shadow: 0 0 0 1px rgba(47, 58, 64, .25); transition: background .3s ease; }
+.slides-dots span.is-on { background: var(--ink); }
+@media (hover: hover) { .slides-nav { opacity: 0; } .card:hover .slides-nav, figure:hover .slides-nav, .slides-nav:focus-visible { opacity: .9; } }
 .card__overlay-word {
   position: absolute; inset: 0;
   display: flex; align-items: center; justify-content: center;

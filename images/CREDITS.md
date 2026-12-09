@@ -1,7 +1,7 @@
 # Image credits
 
 - hero-sumner.jpg, lighthouse-akaroa.jpg, desk-coffee.jpg, desk-vases.jpg: photos supplied by the studio.
-- work-team-mullins.jpg, work-genesis-projects.jpg: screenshots of websites designed by the studio (teammullins.co.nz, genesisprojects.co.nz).
+- work-team-mullins.jpg, work-genesis-projects.jpg: screenshots of websites designed by the studio (teammullins.co.nz, genesisprojects.co.nz). work-r36s.jpg, work-r36s-2.jpg, work-r36s-3.jpg: screenshots of r36s.co.nz, taken 9 December 2026.
 - articles/choosing-web-designer-christchurch.jpg: photo by Compagnons on Unsplash (https://unsplash.com/photos/4UGmm3WRUoQ), Unsplash License (free, commercial use, no attribution required).
 - articles/website-cost-nz.jpg: photo by Cht Gsml on Unsplash (https://unsplash.com/photos/QfQW294I8sQ), Unsplash License (free, commercial use, no attribution required).
 - articles/show-up-google-christchurch.jpg: photo by Tamas Tuzes-Katai on Unsplash (https://unsplash.com/photos/rEn-AdBr3Ig), Unsplash License (free, commercial use, no attribution required).
