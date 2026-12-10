@@ -29,3 +29,4 @@
 - articles/website-traffic-good.jpg: photo by Goumbik on Pixabay (https://pixabay.com/photos/chart-graph-finance-financial-data-2785917/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-more-enquiries.jpg: photo by Firmbee on Pixabay (https://pixabay.com/photos/office-freelancer-computer-business-583841/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-redesign-seo.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/startup-start-up-notebooks-creative-593334/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/write-for-google-or-customers.jpg: photo by freephotocc on Pixabay (https://pixabay.com/photos/laptop-coffee-notebook-pen-glasses-1478822/), Pixabay Content License (free, commercial use, no attribution required).
