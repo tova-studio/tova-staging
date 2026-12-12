@@ -31,3 +31,4 @@
 - articles/website-redesign-seo.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/startup-start-up-notebooks-creative-593334/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/write-for-google-or-customers.jpg: photo by freephotocc on Pixabay (https://pixabay.com/photos/laptop-coffee-notebook-pen-glasses-1478822/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-photos-small-business.jpg: photo by Horacio30 on Pixabay (https://pixabay.com/photos/cellular-phone-camera-4602489/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/website-redesign-vs-rebuild.jpg: photo by stux on Pixabay (https://pixabay.com/photos/pencil-writing-or-drawing-device-4019739/), Pixabay Content License (free, commercial use, no attribution required).
