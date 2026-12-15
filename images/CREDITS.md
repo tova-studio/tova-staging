@@ -33,3 +33,4 @@
 - articles/website-photos-small-business.jpg: photo by Horacio30 on Pixabay (https://pixabay.com/photos/cellular-phone-camera-4602489/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-redesign-vs-rebuild.jpg: photo by stux on Pixabay (https://pixabay.com/photos/pencil-writing-or-drawing-device-4019739/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/google-analytics-small-business.jpg: photo by Goumbik on Pixabay (https://pixabay.com/photos/chart-graph-finance-financial-data-2785979/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/website-privacy-policy.jpg: photo by freephotocc on Pixabay (https://pixabay.com/photos/laptop-coffee-notebook-pen-glasses-1478822/), Pixabay Content License (free, commercial use, no attribution required).
