@@ -35,3 +35,4 @@
 - articles/google-analytics-small-business.jpg: photo by Goumbik on Pixabay (https://pixabay.com/photos/chart-graph-finance-financial-data-2785979/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-privacy-policy.jpg: photo by freephotocc on Pixabay (https://pixabay.com/photos/laptop-coffee-notebook-pen-glasses-1478822/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-booking-payments.jpg: photo by DigitalMarketingAgency on Pixabay (https://pixabay.com/photos/marketing-online-social-media-online-1427786/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/wix-squarespace-custom-website.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/entrepreneur-startup-start-up-man-593378/), Pixabay Content License (free, commercial use, no attribution required).
