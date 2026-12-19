@@ -37,3 +37,4 @@
 - articles/website-booking-payments.jpg: photo by DigitalMarketingAgency on Pixabay (https://pixabay.com/photos/marketing-online-social-media-online-1427786/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/wix-squarespace-custom-website.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/entrepreneur-startup-start-up-man-593378/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-down-what-to-do.jpg: photo by Pexels on Pixabay (https://pixabay.com/photos/desk-laptop-office-notebook-mac-1284085/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/google-reviews-website.jpg: photo by Maria_Domnina on Pixabay (https://pixabay.com/photos/banking-business-button-card-4896672/), Pixabay Content License (free, commercial use, no attribution required).
