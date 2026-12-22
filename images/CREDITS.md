@@ -40,3 +40,4 @@
 - articles/google-reviews-website.jpg: photo by Maria_Domnina on Pixabay (https://pixabay.com/photos/banking-business-button-card-4896672/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-brief.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/startup-start-up-notebooks-creative-593338/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/seo-small-business.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/entrepreneur-startup-start-up-man-593378/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/contact-form-spam.jpg: photo by 6689062 on Pixabay (https://pixabay.com/photos/business-computer-mobile-smartphone-2846221/), Pixabay Content License (free, commercial use, no attribution required).
