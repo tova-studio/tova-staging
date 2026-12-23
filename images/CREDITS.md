@@ -41,3 +41,4 @@
 - articles/website-brief.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/startup-start-up-notebooks-creative-593338/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/seo-small-business.jpg: photo by StartupStockPhotos on Pixabay (https://pixabay.com/photos/entrepreneur-startup-start-up-man-593378/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/contact-form-spam.jpg: photo by 6689062 on Pixabay (https://pixabay.com/photos/business-computer-mobile-smartphone-2846221/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/website-chat-widget.jpg: photo by Monoar_CGI_Artist on Pixabay (https://pixabay.com/photos/laptop-workstation-browsing-tablet-1483974/), Pixabay Content License (free, commercial use, no attribution required).
