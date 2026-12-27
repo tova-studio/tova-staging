@@ -44,3 +44,4 @@
 - articles/website-chat-widget.jpg: photo by Monoar_CGI_Artist on Pixabay (https://pixabay.com/photos/laptop-workstation-browsing-tablet-1483974/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/fix-404-errors.jpg: photo by Noupload on Pixabay (https://pixabay.com/photos/workplace-training-online-laptop-2831045/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/check-website-in-google.jpg: photo by 377053 on Pixabay (https://pixabay.com/photos/macbook-laptop-google-display-459196/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/schema-markup-small-business.jpg: photo by Pexels on Pixabay (https://pixabay.com/photos/laptop-notebook-cellphone-computer-1839876/), Pixabay Content License (free, commercial use, no attribution required).
