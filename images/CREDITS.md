@@ -45,3 +45,4 @@
 - articles/fix-404-errors.jpg: photo by Noupload on Pixabay (https://pixabay.com/photos/workplace-training-online-laptop-2831045/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/check-website-in-google.jpg: photo by 377053 on Pixabay (https://pixabay.com/photos/macbook-laptop-google-display-459196/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/schema-markup-small-business.jpg: photo by Pexels on Pixabay (https://pixabay.com/photos/laptop-notebook-cellphone-computer-1839876/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/website-backup-restore.jpg: photo by StockSnap on Pixabay (https://pixabay.com/photos/computer-hard-drive-parts-desk-2607018/), Pixabay Content License (free, commercial use, no attribution required).

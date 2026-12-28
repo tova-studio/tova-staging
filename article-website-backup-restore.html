@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Montserrat:wght@100;200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=20261118">
+  <script>document.documentElement.classList.add('js');</script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KZ2X62M5');</script>
+  <!-- End Google Tag Manager -->
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Tova"><meta name="theme-color" content="#F6EEDF">  <title>How do I back up my website and restore it? — Tova Digital</title>
+  <meta name="description" content="Website backups explained in plain English: what to back up, how often, where to keep copies, how to test a restore, and questions to ask your host.">
+  <meta property="og:title" content="How do I back up my website and restore it if it breaks?">
+  <meta property="og:description" content="Website backups explained in plain English: what to back up, how often, where to keep copies, how to test a restore, and questions to ask your host.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://tovadigital.co.nz/images/articles/website-backup-restore.jpg">
+  <link rel="canonical" href="https://tovadigital.co.nz/article-website-backup-restore.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How do I back up my website and restore it if it breaks?">
+  <meta name="twitter:description" content="Website backups explained in plain English: what to back up, how often, where to keep copies, how to test a restore, and questions to ask your host.">
+  <meta name="twitter:image" content="https://tovadigital.co.nz/images/articles/website-backup-restore.jpg">
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BlogPosting",
+            "headline": "How do I back up my website and restore it if it breaks?",
+            "description": "Website backups explained in plain English: what to back up, how often, where to keep copies, how to test a restore, and questions to ask your host.",
+            "datePublished": "2026-12-29",
+            "dateModified": "2026-12-29",
+            "author": {
+              "@type": "Organization",
+              "name": "Tova Digital",
+              "url": "https://tovadigital.co.nz/about.html"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Tova Digital",
+              "url": "https://tovadigital.co.nz/"
+            },
+            "image": "https://tovadigital.co.nz/images/articles/website-backup-restore.jpg",
+            "mainEntityOfPage": "https://tovadigital.co.nz/article-website-backup-restore.html",
+            "inLanguage": "en-NZ"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How often should I back up my website?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on how often your site changes. A site that rarely changes needs fewer backups than a shop taking orders or a site with a booking form. Ask yourself how much you could stand to lose, and back up at least that often."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my host already backing up my website?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Maybe, but do not assume it. Some hosts include backups, some charge extra, and some only keep them for a short time. Ask in writing what is backed up, how often and how long copies are kept."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between a backup and a restore?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A backup is a saved copy of your website. A restore is putting that copy back to bring the site back to how it was. A backup you have never restored is only a hope, so it is worth testing."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I restore my website myself?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sometimes. Many hosts have a restore button, but a full restore can need a developer, especially when a database is involved. Find out who does it, and how they will tell you it is done, before you ever need it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where should I store my website backups?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Keep at least one copy somewhere separate from your host, such as a cloud storage account that you control. That way a single failure cannot take out both your website and its backups."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://tovadigital.co.nz/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Articles",
+                "item": "https://tovadigital.co.nz/articles.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How do I back up my website and restore it if it breaks?",
+                "item": "https://tovadigital.co.nz/article-website-backup-restore.html"
+              }
+            ]
+          }
+        ]
+      }
+      </script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KZ2X62M5" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="topbar">Ōtautahi Christchurch · Aotearoa New Zealand</div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="case-studies.html">Case studies</a>
+        <div class="nav__group">
+          <a href="about.html">About</a>
+          <div class="nav__sub">
+            <a href="articles.html">Articles</a>
+          </div>
+        </div>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="logo" href="index.html" aria-label="Tova Digital home">
+        <span class="logo__word">TOVA</span>
+        <span class="logo__sub">DIGITAL</span>
+      </a>
+      <div class="site-header__cta">
+        <a class="btn btn--sm" href="contact.html">Enquire</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+  <article class="article">
+    <div class="wrap article__wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="articles.html">Articles</a></nav>
+      <header class="article__head">
+        <h1 class="article__title">How do I back up my website and restore it if it breaks?</h1>
+        <p class="article__byline">By <a href="about.html">the Tova Digital team</a> · <time datetime="2026-12-29">29 December 2026</time> · 6 min read</p>
+      </header>
+      <figure class="article__figure"><img src="images/articles/website-backup-restore.jpg" alt="A photo of desk, drive and computer" width="1800" height="1200"></figure>
+      <div class="article__answer"><p class="eyebrow">The short answer</p><p>Back up your whole website, meaning files, database and settings, on a schedule that matches how often it changes. Keep copies in a separate place from your host, and keep several versions. A backup only counts once you have tested restoring it, so ask your host or developer to prove it works.</p></div>
+      <div class="article__body">
+        <p>Most business owners we talk to have never been sure whether their website is backed up. It is one of those jobs that everyone assumes someone else is doing, right up until the day something breaks.</p>
+        <p>This article is written by Tova Digital, a web design studio in Ōtautahi Christchurch with design and engineering under one roof. We will explain what a backup is, what to include, how often to take one, where to keep it, and how to check that it really works.</p>
+
+        <h2>What is a website backup, and why does it matter?</h2>
+        <p>A website backup is a saved copy of everything your site needs to run, kept somewhere you can get it back from. If your site is hacked, an update goes wrong or something is deleted by accident, the copy lets you return to a working version.</p>
+        <p>Think of it like a spare key. You hope never to use it, but a locked door at the wrong moment is a very bad time to start looking for one.</p>
+        <p>Backups are close cousins of security and uptime, but they are a different question. Security tries to stop things going wrong. Backups are what save you when something goes wrong anyway. If your site is already down, our guide on <a href="article-website-down-what-to-do.html">what to do when your website goes down</a> covers the first steps.</p>
+
+        <h2>What do I need to back up?</h2>
+        <p>You need to back up three things: your website files, your database if you have one, and the settings and extras that sit around them. Missing any one can leave you with a copy that does not work.</p>
+        <ul>
+          <li><strong>Website files.</strong> The pages, images, design files and any plugins or add-ons.</li>
+          <li><strong>The database.</strong> If your site is built on a content management system (a CMS, the kind of site you log in to and edit), your pages, posts, orders and form entries often live here, not in the files. See <a href="article-static-vs-cms-website.html">the difference between a static site and a CMS site</a> if you are not sure which you have.</li>
+          <li><strong>Settings and configuration.</strong> Things like redirects, email settings, security certificates and how your domain points to your host.</li>
+          <li><strong>The original materials.</strong> Your logo files, original photos and the text of your pages, kept somewhere you own.</li>
+        </ul>
+        <p>Some sites are simpler than others. A site made of plain files with no database has less to lose, but it still needs a copy. A shop or booking site holds customer and order information that cannot be recreated, so its database matters most of all.</p>
+
+        <h2>How often should I back up my website?</h2>
+        <p>Back up as often as you can afford to lose work. The more often your site changes, the more often it needs a backup.</p>
+        <p>A useful way to decide is to ask, "If the site went back to its last backup right now, what would I have lost?" If the answer is "a few days of nothing much", a regular schedule is plenty. If the answer is "orders, bookings or enquiries from customers", you want backups that run much more often, or that capture changes as they happen.</p>
+        <p>Also take a manual backup before anything risky, such as a big update, a redesign or a change of host. That gives you a clean point to return to.</p>
+
+        <h2>Where should I store my backups?</h2>
+        <p>Store backups away from the place your website lives, and keep more than one version. If your only copy sits on the same server as your site, one failure can take out both.</p>
+        <p>A well-known rule of thumb is the 3-2-1 approach: three copies in total, on two different kinds of storage, with one kept in a different place. You do not need to be rigid about it, but the idea is sound.</p>
+        <ul>
+          <li><strong>Keep copies off the host.</strong> Use a cloud storage account that you control, not just your host's own storage.</li>
+          <li><strong>Keep several versions.</strong> A problem is sometimes noticed days later, and a copy from last night may already include it.</li>
+          <li><strong>Protect the copies.</strong> Use a strong password and two-step login on the account that holds them, because backups contain your customers' information.</li>
+          <li><strong>Make sure you can get in.</strong> The account should be in your business's name, not tied to one person's personal login. This ties into <a href="article-website-ownership-nz.html">who owns your website and domain</a>.</li>
+        </ul>
+
+        <h2>How do I test that a restore actually works?</h2>
+        <p>To test a restore, put a backup onto a separate test copy of your site and check that everything works. Do this before you need it, not after.</p>
+        <p>This is the step almost everyone skips, and it is the one that matters most. A backup can be incomplete, damaged or missing the database, and you will not know until you try.</p>
+        <ol>
+          <li><strong>Ask for a test restore.</strong> Your host or developer restores a recent backup to a private test address, not over your live site.</li>
+          <li><strong>Click through it.</strong> Check your main pages, images, menus and contact form.</li>
+          <li><strong>Check the content.</strong> Make sure recent posts, products or bookings are there if they should be.</li>
+          <li><strong>Note how it went.</strong> Write down who did it, what they needed and how long it took, so you know what to expect in a real emergency.</li>
+          <li><strong>Repeat now and then.</strong> Sites change, so a test that passed once is not a promise forever.</li>
+        </ol>
+
+        <h2>What should I ask my host or developer?</h2>
+        <p>Ask direct questions and get the answers in writing. Backups are one of the quietest parts of a website, so a clear answer tells you a lot about how well your site is being looked after.</p>
+        <ul>
+          <li>Is my website backed up, and does it include both the files and the database?</li>
+          <li>How often are backups taken, and how long do you keep them?</li>
+          <li>Where are the backups stored, and are any kept away from the server my site runs on?</li>
+          <li>Can I have a copy of my backup myself?</li>
+          <li>When did you last test a restore, and what happened?</li>
+          <li>If my site broke tonight, who restores it, and how will I be told it is done?</li>
+          <li>Is this part of what I pay for, or does it cost extra?</li>
+        </ul>
+        <p>A good answer is specific. A vague one, such as "yes, it's all taken care of", is a reason to ask a follow-up. If you are unsure who is responsible, our article on <a href="article-website-maintenance-nz.html">who looks after your website after it launches</a> can help you work that out, and our <a href="article-website-security-check.html">website security check</a> covers the other half of keeping a site safe.</p>
+
+        <h2>So what should you do this week?</h2>
+        <p>Find out whether backups exist, who is responsible, and whether a restore has ever been tested. That is all it takes to move from hoping to knowing.</p>
+        <p>Send the questions above to your host or developer, ask for a test restore, and make sure you hold a copy of your own. If you work with us, our optional care plans keep your site hosted, secure and up to date, and you can see what we do on our <a href="index.html">home page</a>. Our <a href="faq.html">FAQ page</a> answers common questions about working with us.</p>
+      </div>
+      <section class="article__faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="article__faq-item"><h3>How often should I back up my website?</h3><p>It depends on how often your site changes. A site that rarely changes needs fewer backups than a shop taking orders or a site with a booking form. Ask yourself how much you could stand to lose, and back up at least that often.</p></div>
+        <div class="article__faq-item"><h3>Is my host already backing up my website?</h3><p>Maybe, but do not assume it. Some hosts include backups, some charge extra, and some only keep them for a short time. Ask in writing what is backed up, how often and how long copies are kept.</p></div>
+        <div class="article__faq-item"><h3>What is the difference between a backup and a restore?</h3><p>A backup is a saved copy of your website. A restore is putting that copy back to bring the site back to how it was. A backup you have never restored is only a hope, so it is worth testing.</p></div>
+        <div class="article__faq-item"><h3>Can I restore my website myself?</h3><p>Sometimes. Many hosts have a restore button, but a full restore can need a developer, especially when a database is involved. Find out who does it, and how they will tell you it is done, before you ever need it.</p></div>
+        <div class="article__faq-item"><h3>Where should I store my website backups?</h3><p>Keep at least one copy somewhere separate from your host, such as a cloud storage account that you control. That way a single failure cannot take out both your website and its backups.</p></div>
+      </section>
+      <aside class="article__author">
+        <div><p class="article__author-name">Written by the Tova Digital team</p><p>We're a web design studio in Ōtautahi Christchurch with design and engineering under one roof. You can read <a href="about.html">our story</a> to find out more.</p></div>
+      </aside>
+    </div>
+  </article>
+  <section class="wrap section stack center reveal">
+    <h2 class="h2">Not sure your website is backed up?</h2>
+    <p style="max-width: 480px">Tell us about your site and we'll help you work out what is covered and what is not, with no pressure. We'll reply within one working day.</p>
+    <div class="actions"><a class="btn" href="contact.html">Get in touch</a></div>
+  </section>
+</main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__top">
+        <div class="stack" style="max-width: 320px; gap: 16px">
+          <div class="footer-logo">
+            <span class="footer-logo__word">TOVA</span>
+            <span class="footer-logo__sub">DIGITAL</span>
+          </div>
+          <p class="muted small">Websites, brands and digital growth from Ōtautahi Christchurch.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="footer-col" aria-label="Footer">
+            <span class="label">Studio</span>
+            <a href="index.html">Home</a>
+            <a href="index.html#services">Services</a>
+            <a href="case-studies.html">Case studies</a>
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+          <div class="footer-col">
+            <span class="label">Contact</span>
+            <a href="mailto:enquiries@tovadigital.co.nz">enquiries@tovadigital.co.nz</a>
+            <a href="tel:+64223680811">+64 22 368 0811</a>
+            <span>Christchurch, New Zealand</span>
+          </div>
+          <div class="footer-col">
+            <span class="label">Follow</span>
+            <a href="https://instagram.com/" rel="noopener">Instagram</a>
+            <a href="https://pinterest.com/" rel="noopener">Pinterest</a>
+            <a href="https://linkedin.com/" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© <span data-year>2026</span> Tova Digital</span>
+        <span>Made with gratitude in Ōtautahi</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=20261119b" defer></script>
+</body>
+</html>
