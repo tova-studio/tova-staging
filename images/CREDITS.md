@@ -49,3 +49,4 @@
 - articles/change-web-hosting.jpg: photo by donterase on Pixabay (https://pixabay.com/photos/study-workroom-office-glimpse-789631/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/website-testimonials.jpg: photo by GingerQuip on Pixabay (https://pixabay.com/photos/thank-you-thanks-card-message-note-515514/), Pixabay Content License (free, commercial use, no attribution required).
 - articles/keyboard-screen-reader-test.jpg: photo by lukasbieri on Pixabay (https://pixabay.com/photos/laptop-mockup-graphics-tablet-2838921/), Pixabay Content License (free, commercial use, no attribution required).
+- articles/google-business-profile-posts.jpg: photo by Militiamobiles on Pixabay (https://pixabay.com/photos/technician-repair-service-telephone-8323996/), Pixabay Content License (free, commercial use, no attribution required).
